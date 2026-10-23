@@ -1,5 +1,3 @@
-# Cheats
-
 Aliasr uses an enhanced Markdown format with special syntax for parameters and references:
 
 ``````md
@@ -61,14 +59,14 @@ passwordlist
 
 Tags written directly under the `# <file title>` heading apply to **every** command in that file (a cheat's *cheat tags*). Tags written under an individual `## <command>` heading apply only to that command (its *build tags*). Both are used for filtering and search; `aliasr audit -cl` lists every cheat with its build tags.
 
-**Mandatory + exclusive — target:**
+**Mandatory + exclusive - target:**
 
 ```
 target/remote
 target/local
 ```
 
-**Mandatory + exclusive — operating system** (`os/*` references where the command is executed **from**):
+**Mandatory + exclusive - operating system** (`os/*` references where the command is executed **from**):
 
 ```
 os/linux
@@ -109,4 +107,4 @@ port/*
 
 ## Variations
 
-Parameters like `<auth>` can offer a menu of predefined snippets (e.g. different authentication methods) before the build menu opens. See the **[Variations](Variations)** guide.
+Parameters like `<auth>` can offer a menu of predefined snippets (such as different authentication methods) before the build menu opens. See the [**Variations**](03-%E2%80%90-Variations) page.

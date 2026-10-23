@@ -1,5 +1,3 @@
-# Variations
-
 Variations let you create placeholder parameters (such as for authentication) that invoke a separate menu before the build menu when selecting a command. In the variations menu you pick from predefined command snippets, which are substituted when you return to the build menu. See this snippet from [`variations.toml`](https://github.com/Mojo8898/aliasr/blob/main/aliasr/data/cheats/variations.toml):
 
 ```toml

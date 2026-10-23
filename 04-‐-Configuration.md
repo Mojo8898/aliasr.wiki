@@ -1,5 +1,3 @@
-# Configuration
-
 Aliasr is configured via a single TOML file. Refer to the built-in [`config.toml`](https://github.com/Mojo8898/aliasr/blob/main/aliasr/data/config.toml) for every available option. Configuration is loaded in this order (highest priority first):
 
 1. `ALIASR_CONFIG` (if set)
@@ -14,12 +12,12 @@ On first run Aliasr creates `~/.aliasr/` and drops an editable copy of the defau
 
 A few notable options:
 
-- `[creds].confirm_delete` — prompt before deleting a row in the credentials/hosts menu (set `false` for one-key deletes).
-- `[nxc].block_bulk_delete` — forbid the `clear` commands from deleting anything in NetExec (see **[Credentials & Hosts](Credentials-and-Hosts)**).
+* `[creds].confirm_delete` - prompt before deleting a row in the credentials/hosts menu (set `false` for one-key deletes).
+* `[nxc].block_bulk_delete` - forbid the `clear` commands from deleting anything in NetExec (see [**Credentials and Hosts**](05-%E2%80%90-Credentials-and-Hosts)).
 
 ## Keeping your config current
 
-When aliasr starts and your `config.toml` is missing options that a newer version added, it lists them and offers to back your file up to `config.toml.bak` and drop in the current defaults. Decline (or run non-interactively) and it simply proceeds — the missing options still take their default values, since your file is merged over the built-in defaults either way.
+When aliasr starts and your `config.toml` is missing options that a newer version added, it lists them and offers to back your file up to `config.toml.bak` and drop in the current defaults. Decline (or run non-interactively) and it simply proceeds - the missing options still take their default values, since your file is merged over the built-in defaults either way.
 
 ## Projects
 
