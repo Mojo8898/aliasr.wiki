@@ -1,6 +1,6 @@
 # aliasr
 
-Full documentation for **[aliasr](https://github.com/Mojo8898/aliasr)** — a modern, feature-rich TUI launcher for penetration testing commands.
+Full documentation for **[aliasr](https://github.com/Mojo8898/aliasr)** - a modern, feature-rich TUI launcher for penetration testing commands.
 
 New here? Start with the [README](https://github.com/Mojo8898/aliasr#readme) for install and a quick overview, then come back here for the details.
 
