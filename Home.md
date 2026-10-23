@@ -1,6 +1,6 @@
 ## Welcome to the aliasr Wiki
 
-This wiki is the detailed guide to **[aliasr](https://github.com/Mojo8898/aliasr)**, a modern TUI launcher for penetration testing commands. New here? The [README](https://github.com/Mojo8898/aliasr#readme) covers installation and a quick overview; the pages below go deeper:
+This wiki is the detailed guide to **[aliasr](https://github.com/Mojo8898/aliasr)**, a modern TUI launcher for penetration testing commands. New here? The [README](https://github.com/Mojo8898/aliasr#readme) covers installation and a quick overview.
 
 * **[Commands](01-%E2%80%90-Commands)** - The `audit`, `send`, `scan`, `list`, and `clear` subcommands.
 * **[Cheats](02-%E2%80%90-Cheats)** - The cheat markdown format, placeholders, and tags.
